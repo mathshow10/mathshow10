@@ -41,11 +41,11 @@ Lê a tela de um jogo 2D com visão computacional e OCR. Dá para [testar a leit
 <tr>
 <td width="50%" valign="top">
 
-<a href="https://mathshow10.github.io/portifolio-pessoal/#projeto-marmoraria-itajuba"><img src="imagens/marmoraria-itajuba.webp" alt="Página inicial do site da Marmoraria Itajubá" width="100%"></a>
+<a href="https://marmoraria-itajuba.matheuslencione.workers.dev/"><img src="imagens/marmoraria-itajuba.webp" alt="Página inicial do site da Marmoraria Itajubá" width="100%"></a>
 
-### [Site da Marmoraria Itajubá](https://mathshow10.github.io/portifolio-pessoal/#projeto-marmoraria-itajuba)
+### [Site da Marmoraria Itajubá](https://marmoraria-itajuba.matheuslencione.workers.dev/)
 
-Site de oito páginas para uma marmoraria, com catálogo de pedras, galeria e orçamento guiado que chega pronto no WhatsApp da loja.
+Site de oito páginas para uma marmoraria, com catálogo de pedras, galeria e orçamento guiado que chega pronto no WhatsApp da loja. [Abrir o site](https://marmoraria-itajuba.matheuslencione.workers.dev/).
 
 `Eleventy` `JavaScript` `HTML` `CSS`
 
