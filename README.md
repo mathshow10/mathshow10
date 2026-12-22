@@ -30,8 +30,6 @@ responsivo) e [Exercícios de POO em Java](https://github.com/mathshow10/exercic
 - **Uso na faculdade:** Java, Spring Boot, JPA, SQL, MySQL, Flyway
 - **Também conheço:** Flutter e Dart, Figma, Excel avançado
 
-Programo com apoio de assistentes de IA.
-
 ## Trajetória
 
 - **DFATO GAMES** (atual, PJ): atendimento técnico aos jogadores, testes de software e manutenção.
