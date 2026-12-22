@@ -16,6 +16,7 @@ Desenvolvimento de Sistemas na FEPI e transformo tarefas repetitivas do dia a di
 | [**Auxiliador**](https://github.com/mathshow10/helper-medivia) | Lê a tela de um jogo 2D com visão computacional e OCR. Dá para [testar a leitura no navegador](https://mathshow10.github.io/portifolio-pessoal/#projeto-auxiliador). | Python, OpenCV, NumPy, OCR do Windows |
 | [**Payments API**](https://gitlab.com/mathshow10/labs_ferramentas_web) | API REST de clientes com o banco versionado por migrações. Trabalho da faculdade. | Java 21, Spring Boot, JPA, MySQL, Flyway |
 | [**Painel de Viagem**](https://github.com/mathshow10/painel-viagem) | Página para celular com tarefas, mala, passagens com QR Code e guia do dia do voo. [Abrir a demonstração](https://mathshow10.github.io/painel-viagem/). | JavaScript, HTML, CSS |
+| [**Site da Marmoraria Itajubá**](https://mathshow10.github.io/portifolio-pessoal/#projeto-marmoraria-itajuba) | Site de oito páginas para uma marmoraria, com catálogo de pedras, galeria e orçamento guiado que chega pronto no WhatsApp da loja. | Eleventy, JavaScript, HTML, CSS |
 | [**Portfólio**](https://github.com/mathshow10/portifolio-pessoal) | Site com tema claro e escuro. O currículo em PDF sai dos mesmos dados. | Astro, TypeScript, CSS |
 
 O Painel de Suporte e o Auxiliador têm testes automáticos, que rodam no GitHub Actions a cada envio.
