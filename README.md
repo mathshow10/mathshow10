@@ -1,45 +1,41 @@
-<h1 align="center">Olá, eu sou o Matheus Lencione 👋</h1>
+# Matheus Lencione
 
-<p align="center">
-  Estudante de Análise e Desenvolvimento de Sistemas na FEPI, Desenvolvedor Full Stack, prestador de serviços na DFATO GAMES e entusiasta de tecnologia e automação.
-</p>
+Desenvolvedor em início de carreira, com foco em **automação**. Faço suporte técnico na DFATO GAMES, curso Análise e
+Desenvolvimento de Sistemas na FEPI e transformo tarefas repetitivas do dia a dia em ferramentas.
 
----
+[**Portfólio**](https://mathshow10.github.io/portifolio-pessoal/) ·
+[**Currículo em PDF**](https://mathshow10.github.io/portifolio-pessoal/curriculo-matheus-lencione.pdf) ·
+[GitLab](https://gitlab.com/mathshow10) ·
+[matheuslencione@gmail.com](mailto:matheuslencione@gmail.com)
 
-### 🚀 Sobre Mim
-* 🎓 **Formação:** Tecnólogo em Análise e Desenvolvimento de Sistemas na FEPI (2025-2027) e experiência acadêmica prévia em Engenharia de Controle e Automação na UNIFEI.
-* 💼 **Atuação Profissional:** Prestador de serviços de suporte PJ na **DFATO GAMES**, atuando com manutenção, testes de software e atendimento técnico.
-* 💻 **Foco:** Desenvolvimento Full Stack (Front-end e Back-end), automações e criação de soluções eficientes.
-* 🌐 **Idiomas:** Português (Nativo), Inglês (Avançado, C1) e Espanhol (Básico).
-* 📍 **Localização:** Itajubá, Sul de Minas Gerais, Brasil.
+## Projetos
 
----
+| Projeto | O que faz | Tecnologias |
+|---|---|---|
+| [**Painel de Suporte**](https://github.com/mathshow10/painel-suporte) | Automatiza a parte repetitiva do atendimento: atalhos de texto em qualquer programa, busca de casos parecidos e resumo de tickets com IA. Criei para o meu trabalho. | Python, Tkinter, API do Windows, Gemini, extensão do Chrome |
+| [**Auxiliador**](https://github.com/mathshow10/helper-medivia) | Lê a tela de um jogo 2D com visão computacional e OCR. Dá para [testar a leitura no navegador](https://mathshow10.github.io/portifolio-pessoal/#projeto-auxiliador). | Python, OpenCV, NumPy, OCR do Windows |
+| [**Payments API**](https://gitlab.com/mathshow10/labs_ferramentas_web) | API REST de clientes com o banco versionado por migrações. Trabalho da faculdade. | Java 21, Spring Boot, JPA, MySQL, Flyway |
+| [**Painel de Viagem**](https://github.com/mathshow10/painel-viagem) | Página para celular com tarefas, mala, passagens com QR Code e guia do dia do voo. [Abrir a demonstração](https://mathshow10.github.io/painel-viagem/). | JavaScript, HTML, CSS |
+| [**Portfólio**](https://github.com/mathshow10/portifolio-pessoal) | Site com tema claro e escuro. O currículo em PDF sai dos mesmos dados. | Astro, TypeScript, CSS |
 
-### 🛠️ Tecnologias e Ferramentas
+O Painel de Suporte e o Auxiliador têm testes automáticos, que rodam no GitHub Actions a cada envio.
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,js,java,dart,flutter,spring,mysql,html,css,opencv,git,github,gitlab,vscode,figma" alt="Tecnologias principais" />
-</div>
+**Estudos:** [Laboratório de Front-End](https://github.com/mathshow10/Laboratorio-das-aulas-de-Front-End-TADS) (HTML e CSS
+responsivo) e [Exercícios de POO em Java](https://github.com/mathshow10/exercicios-poo-java).
 
-* **Linguagens e Desenvolvimento:** Python, JavaScript, Java, Dart, SQL, HTML, CSS
-* **Back-end, mobile e ferramentas:** Spring Boot, JPA, MySQL, Flyway, Flutter, Astro, Git, GitHub, GitLab
-* **IA & automação:** integração com a API do Google Gemini, OpenCV e OCR, automação de tarefas em Python, Excel avançado
-* **Design e Suporte:** Figma, Photoshop, Canva
+## Tecnologias
 
----
+- **Uso nos meus projetos:** Python, JavaScript, HTML, CSS, Git, GitHub Actions
+- **Uso na faculdade:** Java, Spring Boot, JPA, SQL, MySQL, Flyway
+- **Também conheço:** Flutter e Dart, Figma, Excel avançado
 
-### 📜 Experiências & Projetos em Destaque
-* **[painel-suporte](https://github.com/mathshow10/painel-suporte):** ferramenta em Python e extensão do Chrome que acelera o atendimento de tickets: atalhos de resposta, busca de casos parecidos e IA (Gemini) para melhorar e resumir textos.
-* **[Auxiliador](https://github.com/mathshow10/helper-medivia):** programa em Python que lê a tela de um MMORPG 2D com OpenCV e OCR e cuida das tarefas repetitivas. Dá para [testar a leitura de tela no navegador](https://mathshow10.github.io/portifolio-pessoal/#projeto-auxiliador).
-* **[Painel de Viagem](https://github.com/mathshow10/painel-viagem):** página para celular com contagem regressiva, mala, passagens com QR Code e guia do dia do voo, em um arquivo HTML só. [Abrir a demonstração](https://mathshow10.github.io/painel-viagem/).
-* **[Meu portfólio](https://mathshow10.github.io/portifolio-pessoal/)** ([código](https://github.com/mathshow10/portifolio-pessoal)): site em Astro com tema claro/escuro e currículo em PDF.
-* **[Payments API](https://gitlab.com/mathshow10/labs_ferramentas_web)** e **[Consulta de CEP](https://gitlab.com/mathshow10/consulta-cep-app)** (GitLab): API REST em Java/Spring Boot com MySQL e Flyway, e app Flutter em equipe.
-* **[Exercícios de POO em Java](https://github.com/mathshow10/exercicios-poo-java):** vinte projetos com interface, classe abstrata, herança e polimorfismo, compilados e conferidos por um script a cada envio.
-* **[Laboratorio-das-aulas-de-Front-End-TADS](https://github.com/mathshow10/Laboratorio-das-aulas-de-Front-End-TADS):** exercícios de Front-End da faculdade: loja fictícia responsiva com design system em CSS.
-* **Black Bee Drones (UNIFEI | 2019-2020):** Participação em projeto de extensão com foco em programação, automação de drones, exposição na *DroneShow* (São Paulo) e palestras no SESI (Florianópolis).
+Programo com apoio de assistentes de IA.
 
----
+## Trajetória
 
-### 📫 Contato
-* 🌐 [Portfólio](https://mathshow10.github.io/portifolio-pessoal/)
-* ✉️ matheuslencione@gmail.com
+- **DFATO GAMES** (atual, PJ): atendimento técnico aos jogadores, testes de software e manutenção.
+- **FEPI** (2025 – 2027): Tecnólogo em Análise e Desenvolvimento de Sistemas.
+- **Black Bee Drones, UNIFEI** (2019 – 2020): projeto de drones autônomos, exposição na DroneShow (São Paulo) e palestras no
+  SESI (Florianópolis), durante a graduação em Engenharia de Controle e Automação.
+
+Português nativo, inglês avançado (C1) e espanhol básico. Itajubá, MG.
